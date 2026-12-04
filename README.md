@@ -23,7 +23,7 @@
 |[baaeed.com](https://baaeed.com)<img  width=400/>|[al7arefa.com](https://www.al7arefa.com/)<img  width=400/>|
 |[mostaql.com](https://mostaql.com)<img  width=400/>|[naukrigulf](https://www.naukrigulf.com)<img  width=400/>|
 |[talentsarena.net](https://talentsarena.net)<img  width=400/>|[for9a.com](https://www.for9a.com/en)<img  width=400/>|
-|[bayt.com](https://www.bayt.com/en)<img  width=400/>||
+|[bayt.com](https://www.bayt.com/en)<img  width=400/>|[tivrin.com/ae/jobs](https://tivrin.com/ae/jobs)<img  width=400/>|
 
 ## World Wide Websites
 |||
@@ -35,6 +35,7 @@
 |[angel.co/jobs](http://angel.co/jobs)<img  width=400/>|[relocate.me](https://relocate.me)<img  width=400/>|
 |[upwork.com](http://upwork.com)<img  width=400/>|[crossover.com](http://crossover.com)<img  width=400/>|
 |[teamweek.com](http://teamweek.com)<img  width=400/>|[wellpaid.io](http://wellpaid.io)<img  width=400/>|
+|[tivrin.com/remote](https://tivrin.com/remote)<img  width=400/>|[Tivrin Direct Career Portals](https://github.com/Tivrin/awesome-direct-career-portals)<img  width=400/>|
 |[monster.com](http://monster.com)<img  width=400/>|[jobspresso.co](http://jobspresso.co)<img  width=400/>|
 |[turing.ly](http://turing.ly)<img  width=400/>|[x-team.com](http://x-team.com)<img  width=400/>|
 |[joinimagine.com](http://joinimagine.com)<img  width=400/>|[remotive.io](http://remotive.io)<img  width=400/>|
